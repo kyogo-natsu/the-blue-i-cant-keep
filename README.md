@@ -17,7 +17,7 @@ The expected address for this repository is `https://kyogo-natsu.github.io/the-b
 
 The initial render waits for the cover only. Two concurrent texture jobs fetch the current view and its neighbors with navigation requests prioritized. Thumbnail jumps load their target directly. 3D textures use lossless browser-canvas caches in `public/render/` only when smaller than the originals; other pages retain the original download and existing in-memory resize. Hidden thumbnails use small WebP derivatives; full original JPEGs are retained byte-for-byte for reading view. Failed adjacent prefetches can be retried by navigating again.
 
-Open Graph and Twitter Card metadata use an absolute 1200 × 630 preview of the actual opening spread. `public/share-preview.jpg` is a browser capture with only the external icon controls hidden. No artwork was changed for the preview. X decides when to refresh its cached card.
+Open Graph and Twitter Card metadata use an absolute 1200 × 630 preview of the actual Immersion / the sea spread (original pages 16–17). `public/share-immersion-v2.jpg` is a browser capture with only the external icon controls hidden. No artwork was changed for the preview. X decides when to refresh its cached card.
 
 ## Book construction
 
