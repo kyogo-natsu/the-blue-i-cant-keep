@@ -1,0 +1,346 @@
+[
+  {
+    "number": 1,
+    "filename": "zine1-01.jpg",
+    "title": "The Blue I Could Not Keep",
+    "sha256": "94b76409dcc7762b36419e20eba4c897565ffad2e15aa793852358bd9a3ba5da",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 2,
+    "filename": "zine1-02.jpg",
+    "title": "Contents",
+    "sha256": "096aa2599382c3984c8e1279ba7812c65c482fefc8eb65a3967a8fdc2496132d",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 3,
+    "filename": "zine1-03.jpg",
+    "title": "Overture",
+    "sha256": "593311918ed069008b6e9155122a89d19193d7f71752bc773e0032b85b3aba58",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 4,
+    "filename": "zine1-04.jpg",
+    "title": "Constriction",
+    "sha256": "c0fdce9ec7e6dc576e4c6274ad64ec36c98874d9712e7ed8cca83a916289b669",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 5,
+    "filename": "zine1-05.jpg",
+    "title": "Talented?",
+    "sha256": "cc353905a800c1e21069e21fcef5259fff7bc235e08989d2a9bbabe37ecf11a7",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 6,
+    "filename": "zine1-06.jpg",
+    "title": "Untalented?",
+    "sha256": "f9244ede259372150080d27174ed19a53fa58ec9c4e639fec9d14ddc8a51b29f",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 7,
+    "filename": "zine1-07.jpg",
+    "title": "At the beginning of 2025",
+    "sha256": "b3ece81ea9a09c645683fc490b25c818391294a91ef7f7ce9e0ad8113a3da4ce",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 8,
+    "filename": "zine1-08.jpg",
+    "title": "Expectations",
+    "sha256": "99596476f37d74dddb0a11ce783ed6a9088bccfc2e1c9f8e85098c63c44769da",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 9,
+    "filename": "zine1-09.jpg",
+    "title": "I wanted to escape",
+    "sha256": "54506935a7b92e3a9989c4608b21dbf3b7d36c9675d6f5cf54e21e4d8e3205b9",
+    "width": 3300,
+    "height": 2550
+  },
+  {
+    "number": 10,
+    "filename": "zine1-10.jpg",
+    "title": "Displacement",
+    "sha256": "a36d93d8519f42de7858a5648e9cfe0d55db2a6ccc724ebe8e335bf8d1ed1f17",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 11,
+    "filename": "zine1-11.jpg",
+    "title": "The Golden Pavilion",
+    "sha256": "e1967ca233d17f7d03fb5b507e871b82e27eca90ea04e25cf57d9c1d511c0ec7",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 12,
+    "filename": "zine1-12.jpg",
+    "title": "A place where no one knew me",
+    "sha256": "d4395a39ca596efb2a004bd95e6aa6778d15f77ce6a5ee90f42c6d66c725179b",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 13,
+    "filename": "zine1-13.jpg",
+    "title": "On the plane",
+    "sha256": "2d0be0f249887787ced6bab747b1222c40cc350da3530552d9b4bb53a3b778cb",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 14,
+    "filename": "zine1-14.jpg",
+    "title": "I felt alive",
+    "sha256": "0a4b6e25650cf62c19b7fd201a82e8fb8cd92128d24e6c7cda76072aa32f41dd",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 15,
+    "filename": "zine1-15.jpg",
+    "title": "The first quiet night",
+    "sha256": "cee559018f5fdda532e4769fd083073555397e8c68d8896090b10972fd658e76",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 16,
+    "filename": "zine1-16.jpg",
+    "title": "Immersion",
+    "sha256": "1f8079ecbf52b4b458735eb5c1d05d6b9fa23322d832fa7b99516b6235f7eeeb",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 17,
+    "filename": "zine1-17.jpg",
+    "title": "Go see the sea",
+    "sha256": "9263153596c111237278a8686606d912391079a8590d4ac324ed4718b8a73a2f",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 18,
+    "filename": "zine1-18.jpg",
+    "title": "A small piece of blue",
+    "sha256": "9430f85d433f9dcf1ad89d99a3239e76b23fea892f6620d1e9375c1cf9380c69",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 19,
+    "filename": "zine1-19.jpg",
+    "title": "Walking toward the sea",
+    "sha256": "a916252a524b65de3d915a5d5b8f0cce9abf8b652ca6bb72656830d48f00682c",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 20,
+    "filename": "zine1-20.jpg",
+    "title": "The sea was blue",
+    "sha256": "2c82e81ceef9db04c898138d089898ecc5774cefd411aedc15cfec09218ea2b6",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 21,
+    "filename": "zine1-21.jpg",
+    "title": "Everything felt like a dream",
+    "sha256": "78a0f951489ca43a353af81443cb7a6632670b84df41290cd0b70d7fc07b60d1",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 22,
+    "filename": "zine1-22.jpg",
+    "title": "Fracture",
+    "sha256": "e33aa29f76a2b864a33f677b86c3662d0f83b514c73a5918325fe66b3f0dad0f",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 23,
+    "filename": "zine1-23.jpg",
+    "title": "Snow in Kyoto",
+    "sha256": "3bd802f3091e4559ae006b1515cf3b3e1a1399a85d69992628db4a91668fc03a",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 24,
+    "filename": "zine1-24.jpg",
+    "title": "Beauty and jealousy",
+    "sha256": "a899fbb52373ec9ce24d44abea11145e31a8da2d396938041b83b35bbf858abf",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 25,
+    "filename": "zine1-25.jpg",
+    "title": "Filial piety",
+    "sha256": "aa03b9c7dfac15423aea2747b931c56dc3a850d72e2c7551cd7aba1a6363b0d2",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 26,
+    "filename": "zine1-26.jpg",
+    "title": "The fear of failure",
+    "sha256": "ff55c0f12af1b340fc91be2c63ec468a348920587776d2869dbf9000b022f072",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 27,
+    "filename": "zine1-27.jpg",
+    "title": "A fragmented self",
+    "sha256": "726450e172868dd66c76af6b637d1936670850f86f5d083ded1f8f9827981466",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 28,
+    "filename": "zine1-28.jpg",
+    "title": "Absolution",
+    "sha256": "6072990394f1bd5b511b8e10c6f6a07f469f56187d2ede5af86db5f7ee1b070c",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 29,
+    "filename": "zine1-29.jpg",
+    "title": "A place that felt like an ending",
+    "sha256": "5a53bffa4dfb127dd1267d6697882a768a72d734e2c4ca41b0c7e53ce0cc5a8f",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 30,
+    "filename": "zine1-30.jpg",
+    "title": "Deeper into the forest",
+    "sha256": "6120e0689e84d829943ebb767a08fd14a4d48d6a05bf3334875383b0e440bd92",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 31,
+    "filename": "zine1-31.jpg",
+    "title": "Stepping out of the forest",
+    "sha256": "a566e99b6696ba6286f27524f244af5d3bb69740fb740fcaadf60b359d6693bd",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 32,
+    "filename": "zine1-32.jpg",
+    "title": "Under the moon",
+    "sha256": "a3457200a52905fa57f5c6607b79ca62b06aa7cb462d280391ca3a6cb86cff6a",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 33,
+    "filename": "zine1-33.jpg",
+    "title": "Deeply moved",
+    "sha256": "c9280eca339f2441a3e236352f7e2a409e6e6e825898cebfb8d4c18833421c85",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 34,
+    "filename": "zine1-34.jpg",
+    "title": "Reckoning",
+    "sha256": "71be2986793200c5a3c805298b5e6580ac4098a65a82e123e0db3515fc11a233",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 35,
+    "filename": "zine1-35.jpg",
+    "title": "A message from a friend",
+    "sha256": "9b5b65b496e1a045cbcb49a5a0f477675b91d5b6d592f8e5f2281851962c581b",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 36,
+    "filename": "zine1-36.jpg",
+    "title": "A wave of sadness",
+    "sha256": "03fc17afdf1b84717fa880f83306e93e577780fe54292e5a97bd7f7c0907003e",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 37,
+    "filename": "zine1-37.jpg",
+    "title": "No longer afraid of going home",
+    "sha256": "8783d23c4c33ba17550152f4706772bccd058c33d6697f55b38e323212ee0a75",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 38,
+    "filename": "zine1-38.jpg",
+    "title": "Revelation",
+    "sha256": "79f5dd5acdcc28a931ef6632113f794dfa5ac04f5c41dbf0256cf10f4eddd681",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 39,
+    "filename": "zine1-39.jpg",
+    "title": "The blue, one last time",
+    "sha256": "33c9572142c3f3f70621843726274be4b5951f0871ae9f056b0e8f825ae8b056",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 40,
+    "filename": "zine1-40.jpg",
+    "title": "Blue is a distant color",
+    "sha256": "0ea3605596432dfb2539a37f74e4ba0646c54e26b36e750a26cc0b3ed09dbf0e",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 41,
+    "filename": "zine1-41.jpg",
+    "title": "The blue of my own soul",
+    "sha256": "c1143fe1b4a6ffb3367942a69bd77147d96e663520a94f888a5c2c2e192ecc9c",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 42,
+    "filename": "zine1-42.jpg",
+    "title": "Shimmering water",
+    "sha256": "57f319b4526c6b4082e0a3a80b6ae3ec798d92cea91eeed69d041d88fdada439",
+    "width": 1780,
+    "height": 1376
+  },
+  {
+    "number": 43,
+    "filename": "zine1-43.jpg",
+    "title": "Back cover",
+    "sha256": "1817b8e379d47522a1e41cf84128fbdb1a18407cf2ab93f7193e0f74200db75b",
+    "width": 1780,
+    "height": 1376
+  }
+]

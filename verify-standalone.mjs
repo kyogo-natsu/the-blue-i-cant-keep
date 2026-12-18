@@ -1,0 +1,12 @@
+import {chromium} from 'playwright';
+import {createServer} from 'node:http';
+import {createReadStream} from 'node:fs';
+import assert from 'node:assert/strict';
+const server=createServer((req,res)=>{if(req.url!=='/'){res.writeHead(404);res.end();return;}res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});createReadStream('/workspace/The-Blue-Complete-Zine.html').pipe(res);});
+await new Promise(resolve=>server.listen(3001,'127.0.0.1',resolve));
+const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader']});
+const context=await browser.newContext({viewport:{width:1000,height:800}}),page=await context.newPage(),errors=[],requests=[];
+page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url())&&r.url()!=='http://127.0.0.1:3001/')requests.push(r.url());});
+await page.goto('http://127.0.0.1:3001/',{waitUntil:'domcontentloaded',timeout:120000});await context.setOffline(true);
+await page.waitForFunction(()=>window.__book?.leaves.length===22&&!document.querySelector('#loading'),{},{timeout:120000});
+assert.equal(await page.evaluate(()=>Object.keys(window.__EMBEDDED_ARTWORK).length),44);await page.click('#next');await page.waitForFunction(()=>window.__book.index===1&&!window.__book.motion);await page.click('#zoom');assert.equal(await page.locator('#reader [data-artwork]').count(),2);await page.click('#close-reader');assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);console.log('PASS: complete standalone with all 44 embedded assets, page turn and reader; network offline, zero external requests or browser errors.');await browser.close();await new Promise(resolve=>server.close(resolve));
