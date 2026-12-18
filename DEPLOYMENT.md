@@ -1,14 +1,10 @@
 # 发布状态与账号设置
 
-本地可部署版本已完成，尚未上线。GitHub 返回 `Resource not accessible by integration (createRepository)`，现有连接无法创建仓库；浏览器也未登录 GitHub。这是账号授权限制。
+源码已上传到公开仓库 https://github.com/kyogo-natsu/the-blue-i-cant-keep 。GitHub Actions 已通过依赖安装、单元检查、原图校验与网页构建。
 
-请按以下顺序处理一次：
+仓库所有者需在 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。当前连接具备代码推送权限，但启用 Pages 的 API 返回 403。首次部署在 Pages 尚未开启时会失败；设置完成后重新运行工作流即可。
 
-1. 使用 **kyogo-natsu** 登录 GitHub，新建名为 **the-blue-i-cant-keep** 的 **Public** 空仓库。不勾选 README、license 或 .gitignore，避免产生无关初始提交。
-2. 在 GitHub **Settings → Applications → Installed GitHub Apps** 中找到你连接 ChatGPT/Codex 时安装的 GitHub 应用，选择 **Configure**，将这个新仓库加入允许访问的仓库。回到 ChatGPT 刷新 GitHub 连接，然后回复“已创建并授权”。无需在聊天里提供密码或 token。
-3. 源码推送后，在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。若首次工作流在该设置完成前失败，在 **Actions → Deploy zine to GitHub Pages → Run workflow** 重新运行。以上均为公开仓库的免费功能，不需要信用卡或自定义域名。
-
-授权恢复后，助手可以继续推送现有 main 分支、检查 Pages 部署结果，并验证正式网站。正式网站和仓库链接应在实际创建与部署成功后提供，不能把预定地址当作已上线地址。
+工作流为 build → deploy → verify。后续推送 main 会自动更新网站，并在正式网址上检查交互、图片路径、移动触摸、缩放与末页真实镂空，保存检查报告和截图。公开仓库的 GitHub Pages 不需要付费服务、信用卡或自定义域名。
 
 ## 已完成的本地验证
 
@@ -29,6 +25,6 @@
 
 ## X 文案草稿
 
-The Blue I Could Not Keep — an interactive zine about Japan, self-doubt, and finding a little room to exist. Turn the pages, zoom in, and follow the blue.
+The Blue I Could Not Keep — an interactive zine about a journey I took, self-doubt, and finding a little room to exist. Turn the pages, zoom in, and follow the blue.
 
 在这段文字后附上正式部署成功的网站链接。
