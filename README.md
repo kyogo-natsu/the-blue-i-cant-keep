@@ -15,7 +15,7 @@ The workflow tests source checksums and book geometry, builds, deploys, then che
 
 The expected address for this repository is `https://kyogo-natsu.github.io/the-blue-i-cant-keep/`. It becomes available only after a successful deployment. Other repository names are supported automatically through `GITHUB_REPOSITORY`; set `SITE_URL` for a custom site origin if needed. No paid services or custom domain are required.
 
-The initial render waits for the cover only. Two concurrent texture jobs fetch the current view and its neighbors with navigation requests prioritized. Thumbnail jumps load their target directly. 3D textures use lossless browser-canvas caches in `public/render/` only when smaller than the originals; other pages retain the original download and existing in-memory resize. Hidden thumbnails use small WebP derivatives; full original JPEGs are retained byte-for-byte for reading view. Failed adjacent prefetches can be retried by navigating again.
+The initial render waits for the cover only. Two concurrent texture jobs fetch the current view and its neighbors with navigation requests prioritized. Thumbnail jumps load their target directly. The 3D viewer uses the original artwork with an in-memory resize for large textures. Hidden thumbnails use small WebP derivatives; full original JPEGs are retained byte-for-byte for reading view. Failed adjacent prefetches can be retried by navigating again.
 
 Open Graph and Twitter Card metadata use an absolute 1200 × 630 preview of the actual Immersion / the sea spread (original pages 16–17). `public/share-immersion-v2.jpg` is a browser capture with only the external icon controls hidden. No artwork was changed for the preview. X decides when to refresh its cached card.
 
@@ -61,7 +61,7 @@ npx playwright install chromium
 node scripts/verify-live.mjs http://127.0.0.1:3001/the-blue-i-cant-keep/
 ```
 
-To regenerate texture caches, run the dev server and `node scripts/prepare-render-assets.mjs` (requires Python/Pillow locally). The browser performs the same resize as the viewer; the utility verifies lossless RGB round trips. The deployment uses the checked-in caches and needs no Python.
+The legacy 1280px textures in `public/render/` can be regenerated with `scripts/prepare-render-assets.mjs` (requires Python/Pillow locally). The current 3D viewer reads artwork from `public/pages/`.
 
 `CHROMIUM_EXECUTABLE_PATH` optionally selects an installed Chromium binary for the browser check. Development uses port 3000; the example preview uses 3001. Static assets use Vite's repository base path. `0` resets the 3D zoom; the magnifier opens full original images.
 
