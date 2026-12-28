@@ -90,8 +90,9 @@ export class Book {
     }
   }
   async loadTexture(i){
-    const t=await new THREE.TextureLoader().loadAsync(C.pages[i].renderSrc||C.pages[i].src),image=t.image;
-    const scale=Math.min(1,(C.maxTextureEdge??1280)/Math.max(image.width,image.height));
+    const t=await new THREE.TextureLoader().loadAsync(C.pages[i].src),image=t.image;
+    const maxEdge=Math.min(C.maxTextureEdge,this.renderer.capabilities.maxTextureSize);
+    const scale=Math.min(1,maxEdge/Math.max(image.width,image.height));
     if(scale<1){const canvas=document.createElement('canvas');canvas.width=Math.round(image.width*scale);canvas.height=Math.round(image.height*scale);const ctx=canvas.getContext('2d');ctx.imageSmoothingQuality='high';ctx.drawImage(image,0,0,canvas.width,canvas.height);t.image=canvas;image.src='';}
     t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=Math.min(8,this.renderer.capabilities.getMaxAnisotropy());t.needsUpdate=true;
     this.textures[i]=t;const leaf=this.leaves[Math.floor(i/2)],mesh=i%2?leaf.back:leaf.front;mesh.material.map=t;mesh.material.needsUpdate=true;this.dirtyFrames=Math.max(this.dirtyFrames??0,2);return t;
